@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+
+echo "Running ESLint..."
+npm run lint
+
+echo "Running Unit Tests..."
+npm test
+
+echo "Building Project..."
+npm run build
